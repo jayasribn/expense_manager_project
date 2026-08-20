@@ -1,0 +1,31 @@
+>>> Adding sample records
+
+>>> All records
+[001] 2026-08-01 | Expense | Food            | -    180.00 | Lunch
+[002] 2026-08-02 | Expense | Travel          | -     40.00 | Bus fare
+[003] 2026-08-03 | Income  | Salary          | +  40000.00 | August salary
+[004] 2026-08-05 | Expense | Food            | -    650.00 | Groceries
+[005] 2026-08-07 | Expense | Rent            | -   8000.00 | August rent
+
+>>> Attempting invalid entry (negative amount)
+Rejected as expected -> Amount must be greater than zero.
+
+>>> Attempting invalid entry (bad date)
+Rejected as expected -> Date must be in YYYY-MM-DD format and a real date.
+
+>>> Filter: Food category only
+[001] 2026-08-01 | Expense | Food            | -    180.00 | Lunch
+[004] 2026-08-05 | Expense | Food            | -    650.00 | Groceries
+
+>>> Category-wise expense summary
+Rent           : 8000.00
+Food           : 830.00
+Travel         : 40.00
+
+>>> Monthly summary
+2026-08 {'income': 40000.0, 'expense': 8870.0, 'net': 31130.0}
+
+>>> Overall totals
+Total Income : 40000.0
+Total Expense: 8870.0
+Net Balance  : 31130.0

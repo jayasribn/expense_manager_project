@@ -1,0 +1,50 @@
+[
+  {
+    "record_id": 1,
+    "date": "2026-08-01",
+    "category": "Food",
+    "description": "Lunch",
+    "amount": 180.0,
+    "entry_type": "Expense"
+  },
+  {
+    "record_id": 2,
+    "date": "2026-08-02",
+    "category": "Travel",
+    "description": "Bus fare",
+    "amount": 40.0,
+    "entry_type": "Expense"
+  },
+  {
+    "record_id": 3,
+    "date": "2026-08-03",
+    "category": "Salary",
+    "description": "August salary",
+    "amount": 40000.0,
+    "entry_type": "Income"
+  },
+  {
+    "record_id": 4,
+    "date": "2026-08-05",
+    "category": "Food",
+    "description": "Groceries",
+    "amount": 650.0,
+    "entry_type": "Expense"
+  },
+  {
+    "record_id": 5,
+    "date": "2026-08-07",
+    "category": "Rent",
+    "description": "August rent",
+    "amount": 8000.0,
+    "entry_type": "Expense"
+  },
+  {
+    "record_id": 6,
+    "date": "2026-08-20",
+    "category": "food",
+    "description": "lunch",
+    "amount": 150.0,
+    "entry_type": "Expense"
+  }
+]
